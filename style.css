@@ -1,0 +1,248 @@
+.navbar{
+     background-color: saddlebrown;
+     padding :10px 10px;
+     display : flex;
+     align-items: center;
+     justify-content : space-between;
+     gap:30px;
+     
+}
+.nav_links{
+    display: flex;
+    list-style: none;
+    gap:20px;
+}
+
+.logo_section{
+    display:flex;
+    align-items:end;
+
+}
+
+.logo_img{
+    width: 0px;
+    height: 0px;
+    padding: 0px;
+    display:flex;
+    border-radius:50%;
+}
+
+.nav_links a {
+    font-family: sans-serif;
+    color: bisque;
+    font-size:20px;
+}
+.hero_section{
+    display:flex;
+    justify-content: center;
+    background-color: bisque;
+    gap: 5px;
+    width: 100%;
+    margin-bottom: 10px;
+    padding-bottom: 20px;
+}
+
+.hero-image{
+    width: 50%;
+    flex: o o 50%;
+}
+.hero-image img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.hero-text{
+    width: 50%;
+    flex: 0 0 50%;
+
+}
+.hero-text h1{
+    color: antiquewhite;
+    font-style: italic;
+    box-sizing: border-box;
+    background-color: bisque;
+    color:saddlebrown;
+    text-align: center;
+    display: block;
+    border-radius: 50px;
+    text-size-adjust: 100%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    font-size: 38px;
+    margin-block-end: 40px;
+}
+.hero-text h1{
+    color:saddlebrown;
+    font-style: italic;
+    font-size: 48px;
+}
+
+.hero-text h2{
+    color: saddlebrown;
+    font-size: 36px;
+}
+.hero-text p{
+    color: saddlebrown;
+    font-size: 36px;
+}
+
+.features_section_wrapper{
+    padding-top: 40px;
+
+}
+
+.Features_heading{
+    color:saddlebrown;
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 48px;
+    font:bold;
+    background-color: antiquewhite;
+}
+
+.features_section{
+    display :flex;
+    justify-content: center;
+    gap :100px;
+    margin-top :10px;
+    flex-wrap:nowrap; 
+    flex-direction: row;
+    background-color: saddlebrown;
+
+}
+
+.card{
+    background-color: antiquewhite;
+    padding:40px;
+    border-radius: 10px;
+    box-shadow: grey;
+    text-align:center;
+    width:300px;
+
+}
+
+.card img{
+    width:100%;
+    height:auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.statistics_section_wrapper{
+    padding:40px;
+}
+
+.statistics_heading{
+    background-color: saddlebrown;
+    font-size: 48px;
+    text-align: center;
+    width:100%;
+    display:flex;
+    font: bold;
+    color: antiquewhite;
+    padding-left:550px;
+}
+.statistics_section{
+
+display: flex;
+justify-content: space-around;
+align-items: center;
+gap: 20px;
+background-color: antiquewhite;
+border-radius: 15px;
+}
+.stat-box{
+    background-color: saddlebrown;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    box-shadow: grey;
+    display:block;
+}
+
+.stat-box h2{
+    color: antiquewhite;
+    font-style: italic;
+    text-align: center;
+    display: flex;
+    border-radius: 50px;
+    font-size:48;
+
+
+}
+
+.stat-box p{
+    color:antiquewhite;
+    font-style: italic;
+    text-align: center;
+    display: flex;
+    font-size: 38px;
+}
+
+
+.Testimonials_section_wrapper{
+padding: 40px;
+}
+
+.Testimonials_heading{
+    background-color: saddlebrown;
+    font-size: 48px;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    font:bold;
+    color: antiquewhite;
+    padding-left: 500px;
+
+}
+.Testimonials_section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: antiquewhite;
+    border-radius: 15px;
+
+}
+
+
+.test-box{
+background-color: antiquewhite;
+text-align: center;
+width: 100%;
+display: block;
+box-shadow: grey;
+border-radius: 10px;
+}
+.test-box p{
+color: saddlebrown;
+font-style: italic;
+text-align: center;
+display: flex;
+font-size: 36px;
+
+}
+
+.test-box h3{
+color: saddlebrown;
+font-style: italic;
+text-align: center;
+display: flex;
+font-size:36px;
+border-radius: 50px;
+}
+
+.footer{
+    background-color: saddlebrown;
+    text-align: center;
+    justify-content: center;
+}
+
+.footer p{
+    color: antiquewhite;
+    font-style: italic;
+}
